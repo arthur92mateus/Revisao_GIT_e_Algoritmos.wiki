@@ -1,4 +1,4 @@
-1	Analise o valor das variáveis após executar o seguinte código:
+**Analise o valor das variáveis após executar o seguinte código:**
 
 #include <stdio.h>
 
