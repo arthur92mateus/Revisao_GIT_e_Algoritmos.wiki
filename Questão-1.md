@@ -16,3 +16,5 @@ printf("7 + c * --d / e = %.3f\n", 7 + c * --d / (float)e);
 
 return 0;
 }
+
+## RESOLUÇÃO
