@@ -1,4 +1,4 @@
-##  **Analise o valor das variáveis após executar o seguinte código:**
+``##  **Analise o valor das variáveis após executar o seguinte código:**
 
  #include <stdio.h>
 
@@ -18,16 +18,16 @@
  }
 
 ##  RESOLUÇÃO
- Após executar o código, as saídas são:
- a * b / c = 0.667
- a * b % c + 1 = 3
- ++a * b - c-- = 1
- 7 - - b * ++d = 17
- a / b / c = 0.500
- 7 + c * --d / e = 8.600
- 2 * a % - b + c + 1 = 3
- 39 / - ++e - + 29 % c = -7.500
- 7 - + ++a % (3+b) = 4
+` Após executar o código, as saídas são:`
+ `a * b / c = 0.667`
+ `a * b % c + 1 = 3`
+ `++a * b - c-- = 1`
+ `7 - - b * ++d = 17`
+ `a / b / c = 0.500`
+ `7 + c * --d / e = 8.600`
+ `2 * a % - b + c + 1 = 3`
+ `39 / - ++e - + 29 % c = -7.500`
+ `7 - + ++a % (3+b) = 4`
 
  Ao final da execução, os valores das variáveis são:
 a = 3
