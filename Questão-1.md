@@ -1,4 +1,4 @@
- **Analise o valor das variáveis após executar o seguinte código:**
+##  **Analise o valor das variáveis após executar o seguinte código:**
 
  #include <stdio.h>
 
@@ -17,7 +17,7 @@
  return 0;
  }
 
- RESOLUÇÃO
+##  RESOLUÇÃO
  Após executar o código, as saídas são:
  a * b / c = 0.667
  a * b % c + 1 = 3
