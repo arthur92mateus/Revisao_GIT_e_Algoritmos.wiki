@@ -1,7 +1,7 @@
 # Crie um programa em C que receba os dados de um estudante e
-# avalie se este estudante ´e aprovado se ele obtiver nota m´ınima de 7
-# e frequˆencia m´ınima de 75%.
-Adicione toda a l´ogica em um ´unico if.
+# avalie se este estudante é aprovado se ele obtiver nota mínima de 7
+# e frequência mínima de 75%.
+Adicione toda a lógica em um ´único if.
 
 # resposta:
 
