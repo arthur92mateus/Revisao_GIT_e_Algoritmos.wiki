@@ -1,4 +1,4 @@
-# O que ´e um vetor?
+# O que é um vetor?
 
 # A)Explique o funcionamento de um vetor e como ele é tratado no C.
 
