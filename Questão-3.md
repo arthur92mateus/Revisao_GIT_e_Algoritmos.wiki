@@ -19,4 +19,4 @@ printf("%.2f\n", c); return 0;
 # RESOLUÇÃO:
 0.00
 
-Isso considerando os valores iniciais a = 5 e b = 11.
+Isso considerando os valores iniciais a = 5  b = 11.
