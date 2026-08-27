@@ -17,7 +17,7 @@
  return 0;
  }
 
-##  RESOLUÇÃO
+##  RESOLUÇÃO:
  Após executar o código, as saídas são:
  a * b / c = 0.667
  a * b % c + 1 = 3
