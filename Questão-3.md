@@ -3,7 +3,9 @@
 #include <stdio.h>
 
 int main() {
-int a = 5; int b = 11; float c;
+int a = 5; 
+int b = 11; 
+float c;
 
 scanf("%d %d", &a, &b);
 
