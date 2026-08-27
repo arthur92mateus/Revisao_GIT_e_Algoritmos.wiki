@@ -17,3 +17,6 @@ c = (float)(a / b);
 printf("%.2f\n", c); return 0;
 
 # RESOLUÇÃO:
+0.00
+
+Isso considerando os valores iniciais a = 5 e b = 11.
